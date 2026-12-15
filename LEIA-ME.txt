@@ -1,0 +1,31 @@
+ED-GESTÃO DE TAREFAS — APP PARA TELEMÓVEL
+
+Ficheiros: index.html, manifest.json, sw.js, pasta icons.
+Têm de ficar todos juntos na mesma pasta.
+
+O app só se instala no telemóvel quando está num endereço https.
+Abrir o index.html directamente do ficheiro não permite instalar.
+
+OPÇÃO 1 (mais fácil) — Netlify Drop
+1. Abra app.netlify.com/drop no navegador.
+2. Arraste a pasta inteira para a página.
+3. Receberá um endereço https. Abra-o no telemóvel.
+
+OPÇÃO 2 — GitHub Pages
+1. Crie um repositório no GitHub e envie estes ficheiros.
+2. Em Settings > Pages, escolha a branch main.
+3. Abra o endereço https://SEU-NOME.github.io/NOME-DO-REPOSITORIO/
+
+INSTALAR NO TELEMÓVEL
+Android (Chrome): menu ⋮ > "Instalar app" (ou o botão "Instalar no telemóvel" dentro da app).
+iPhone (Safari): botão Partilhar > "Adicionar ao ecrã principal".
+
+NOTAS
+- Os dados ficam no telemóvel (localStorage). Limpar os dados do navegador apaga tudo.
+- Funciona offline depois da primeira abertura.
+- O Assistente IA está desligado: precisa de um servidor com chave de API.
+
+NOVIDADES DESTA VERSÃO
+- Tema Garden Gate, claro e escuro.
+- Aba Início, aba Admin (chefe e sub-chefe), exames com botão Adiar e modalidade online ou presencial.
+- Para actualizar uma versão já instalada: volte a enviar a pasta para o mesmo sítio e abra a app com internet duas vezes.
